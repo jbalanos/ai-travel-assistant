@@ -1,0 +1,35 @@
+# Byte-compiled / cache files
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+.envrc
+.python-version
+
+# Package/build artifacts
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+
+# IDE/editor files
+.idea/
+.vscode/
+*.swp
+
+# Data/state generated at runtime
+data/*.sqlite*
+data/faqs_pdf_index/
+
+# OS files
+.DS_Store
+Thumbs.db
